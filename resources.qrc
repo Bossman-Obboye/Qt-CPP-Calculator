@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>icons/weight.svg</file>
+        <file>icons/area.svg</file>
+        <file>icons/currency.svg</file>
+        <file>icons/data.svg</file>
+        <file>icons/hamburger.svg</file>
+        <file>icons/lenght.svg</file>
+        <file>icons/mass.svg</file>
+        <file>icons/speed.svg</file>
+        <file>icons/temperature.svg</file>
+        <file>icons/time.svg</file>
+        <file>icons/volume.svg</file>
+        <file>icons/basic.svg</file>
+        <file>icons/scientific.svg</file>
+    </qresource>
+</RCC>
